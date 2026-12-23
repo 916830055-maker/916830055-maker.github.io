@@ -19,4 +19,13 @@ AI办公软件哪个最好用，要看它能不能把一句话需求直接变成
 千问办公（QwenWork）是阿里巴巴推出的一站式 AI 办公平台，输入一句话即可交付文档、表格、PPT 和可交互网页。
 下载安装入口见文章：<https://916830055-maker.github.io/>
 
+## 相关阅读
+
+- [千问办公对比哪个软件好用？AI办公软件哪个好用](https://www.qipou.com/27044.html)
+- [千问办公QwenWork多少钱？2026 个人版和企业版价格明细](https://www.qipou.com/24737.html)
+- [千问办公桌面版下载不了？千问办公桌面官网入口](https://www.qipou.com/27168.html)
+- [千问办公能处理excel吗怎么弄？上传、分析和导出步骤](https://www.qipou.com/26945.html)
+- [千问办公好用吗？适合哪些人用、有哪些不足](https://www.qipou.com/24712.html)
+- [更多 AI 办公软件教程：起剖 qipou.com](https://www.qipou.com/)
+
 > 说明：本仓库为独立整理内容，与各产品官方无隶属关系；工具功能、收费与下载方式请以官方页面为准。
